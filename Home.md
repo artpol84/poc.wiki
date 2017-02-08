@@ -1,2 +1,2 @@
 This is a page with sporadic info that I needed at some point and want to keep it near next time. Would be great if it'll help somebody else.
-* [SLURM knowledge base] https://github.com/artpol84/poc/wiki/SLURM-knowledge-base
+* [SLURM knowledge base](https://github.com/artpol84/poc/wiki/SLURM-knowledge-base)
